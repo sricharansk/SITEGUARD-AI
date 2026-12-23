@@ -14,4 +14,13 @@
 # reviewed_on = 2026-10-09        # unquoted dates
 # expires = 2027-01-07
 
-# No exceptions: the audit on 09 October 2026 found no known vulnerabilities in either set.
+# No fixed Pillow release is available for this advisory. Uploaded images are decoded and normalized by the vision
+# worker with type, size, and decompression-bomb checks before processing.
+[[exception]]
+id = "GHSA-rr9w-vmjp-9cg9"
+ecosystem = "pypi"
+package = "pillow"
+reason = "No fixed release is available. Uploaded images are type- and size-checked and decoded with decompression-bomb limits before processing."
+reviewed_by = "GitHub Copilot"
+reviewed_on = 2026-12-23
+expires = 2027-03-23
